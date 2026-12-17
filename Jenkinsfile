@@ -6,12 +6,12 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                sh 'mvn package -DskipTests'
+                sh 'mvn -B package -DskipTests'
             }
         }
         stage('Unit Test') {
             steps {
-                sh 'mvn test'
+                sh 'mvn -B test'
             }
         }
     }
